@@ -1,5 +1,7 @@
 One of the best sources is: https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks
 
+Markdown => https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 NB-Viewer => https://nbviewer.jupyter.org/
 
 data analysis: https://nbviewer.jupyter.org/github/Tanu-N-Prabhu/Python/blob/master/Exploratory_data_Analysis.ipynb
